@@ -1,0 +1,134 @@
+[
+  {
+    "id": "c01",
+    "frente": "apple",
+    "verso": "maçã",
+    "exemplo": "I eat an apple every morning.",
+    "tema": "comida",
+    "repeticoes": 0,
+    "facilidade": 2.5,
+    "intervaloDias": 0,
+    "vencimento": "2026-12-15"
+  },
+  {
+    "id": "c02",
+    "frente": "bread",
+    "verso": "pão",
+    "exemplo": "The bread is still warm.",
+    "tema": "comida",
+    "repeticoes": 1,
+    "facilidade": 2.5,
+    "intervaloDias": 1,
+    "vencimento": "2026-12-15"
+  },
+  {
+    "id": "c03",
+    "frente": "coffee",
+    "verso": "café",
+    "exemplo": "She drinks coffee without sugar.",
+    "tema": "comida",
+    "repeticoes": 2,
+    "facilidade": 2.5,
+    "intervaloDias": 6,
+    "vencimento": "2026-12-16"
+  },
+  {
+    "id": "c04",
+    "frente": "train",
+    "verso": "trem",
+    "exemplo": "The train leaves at nine.",
+    "tema": "viagem",
+    "repeticoes": 0,
+    "facilidade": 2.5,
+    "intervaloDias": 0,
+    "vencimento": "2026-12-15"
+  },
+  {
+    "id": "c05",
+    "frente": "ticket",
+    "verso": "passagem / ingresso",
+    "exemplo": "I bought a ticket to Lisbon.",
+    "tema": "viagem",
+    "repeticoes": 1,
+    "facilidade": 2.5,
+    "intervaloDias": 1,
+    "vencimento": "2026-12-17"
+  },
+  {
+    "id": "c06",
+    "frente": "map",
+    "verso": "mapa",
+    "exemplo": "This map shows the old town.",
+    "tema": "viagem",
+    "repeticoes": 2,
+    "facilidade": 2.5,
+    "intervaloDias": 6,
+    "vencimento": "2026-12-20"
+  },
+  {
+    "id": "c07",
+    "frente": "morning",
+    "verso": "manhã",
+    "exemplo": "Good morning, how are you?",
+    "tema": "rotina",
+    "repeticoes": 0,
+    "facilidade": 2.5,
+    "intervaloDias": 0,
+    "vencimento": "2026-12-15"
+  },
+  {
+    "id": "c08",
+    "frente": "tomorrow",
+    "verso": "amanhã",
+    "exemplo": "See you tomorrow at work.",
+    "tema": "rotina",
+    "repeticoes": 1,
+    "facilidade": 2.5,
+    "intervaloDias": 1,
+    "vencimento": "2026-12-18"
+  },
+  {
+    "id": "c09",
+    "frente": "yesterday",
+    "verso": "ontem",
+    "exemplo": "Yesterday it rained all day.",
+    "tema": "rotina",
+    "repeticoes": 2,
+    "facilidade": 2.5,
+    "intervaloDias": 6,
+    "vencimento": "2026-12-15"
+  },
+  {
+    "id": "c10",
+    "frente": "book",
+    "verso": "livro",
+    "exemplo": "This book is about the sea.",
+    "tema": "estudo",
+    "repeticoes": 0,
+    "facilidade": 2.5,
+    "intervaloDias": 0,
+    "vencimento": "2026-12-19"
+  },
+  {
+    "id": "c11",
+    "frente": "question",
+    "verso": "pergunta",
+    "exemplo": "That is a good question.",
+    "tema": "estudo",
+    "repeticoes": 1,
+    "facilidade": 2.5,
+    "intervaloDias": 1,
+    "vencimento": "2026-12-15"
+  },
+  {
+    "id": "c12",
+    "frente": "answer",
+    "verso": "resposta",
+    "exemplo": "Her answer was very clear.",
+    "tema": "estudo",
+    "repeticoes": 2,
+    "facilidade": 2.5,
+    "intervaloDias": 6,
+    "vencimento": "2026-12-21"
+  }
+]
