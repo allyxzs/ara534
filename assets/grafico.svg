@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#fdf6e3"/>
+<text x="40" y="44" font-family="Verdana,sans-serif" font-size="24" fill="#33302a">ARA 534 — cartões vencendo por dia</text>
+<path d="M30 78 Q 410 118 790 78" fill="none" stroke="#8a7a5c" stroke-width="2"/>
+<rect x="56" y="110" width="64" height="270" rx="4" fill="#c0392b"/>
+<text x="88" y="102" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">6</text>
+<text x="88" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">hoje</text>
+<text x="88" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-15</text>
+<rect x="158" y="335" width="64" height="45" rx="4" fill="#2e7d6b"/>
+<text x="190" y="327" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">1</text>
+<text x="190" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">+1d</text>
+<text x="190" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-16</text>
+<rect x="260" y="335" width="64" height="45" rx="4" fill="#2e7d6b"/>
+<text x="292" y="327" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">1</text>
+<text x="292" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">+2d</text>
+<text x="292" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-17</text>
+<rect x="362" y="335" width="64" height="45" rx="4" fill="#2e7d6b"/>
+<text x="394" y="327" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">1</text>
+<text x="394" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">+3d</text>
+<text x="394" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-18</text>
+<rect x="464" y="335" width="64" height="45" rx="4" fill="#2e7d6b"/>
+<text x="496" y="327" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">1</text>
+<text x="496" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">+4d</text>
+<text x="496" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-19</text>
+<rect x="566" y="335" width="64" height="45" rx="4" fill="#2e7d6b"/>
+<text x="598" y="327" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">1</text>
+<text x="598" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">+5d</text>
+<text x="598" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-20</text>
+<rect x="668" y="335" width="64" height="45" rx="4" fill="#2e7d6b"/>
+<text x="700" y="327" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" fill="#33302a">1</text>
+<text x="700" y="404" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#33302a">+6d</text>
+<text x="700" y="424" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#8a7a5c">12-21</text>
+<line x1="40" y1="380" x2="780" y2="380" stroke="#33302a" stroke-width="2"/>
+<text x="40" y="446" font-family="Verdana,sans-serif" font-size="14" fill="#8a7a5c">Baralho de exemplo local · 12 cartões · 6 vencidos hoje (2026-12-15)</text>
+</svg>

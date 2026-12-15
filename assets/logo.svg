@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+<rect width="192" height="192" rx="24" fill="#fdf6e3"/>
+<path d="M8 44 Q 96 72 184 44" fill="none" stroke="#8a7a5c" stroke-width="3"/>
+<g><rect x="30" y="52" width="56" height="76" rx="4" fill="#fffdf4" stroke="#d8c9a8" transform="rotate(-3 58 90)"/>
+<rect x="52" y="38" width="10" height="26" rx="2" fill="#d9a441"/>
+<text x="58" y="98" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" font-weight="bold" fill="#33302a">apple</text></g>
+<g><rect x="106" y="52" width="56" height="76" rx="4" fill="#fffdf4" stroke="#d8c9a8" transform="rotate(3 134 90)"/>
+<rect x="128" y="38" width="10" height="26" rx="2" fill="#d9a441"/>
+<text x="134" y="98" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" font-weight="bold" fill="#c0392b">maçã</text></g>
+<text x="96" y="168" text-anchor="middle" font-family="Verdana,sans-serif" font-size="20" fill="#2e7d6b">ARA 534</text>
+</svg>
