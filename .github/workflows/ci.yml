@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara534
+          ./bin/ara534 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara534 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara534 grafico /tmp/ara534-grafico.svg
+          diff assets/grafico.svg /tmp/ara534-grafico.svg
+      - name: Baralho de exemplo confere
+        run: ./bin/ara534 baralho exemplo/baralho.json
